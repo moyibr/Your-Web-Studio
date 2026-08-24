@@ -32,9 +32,29 @@ export function whatsappLink(projectName) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 }
 
-// Ordered cheapest → most expensive (Essential → Advanced → Premium) so the
-// grid reads as a natural upgrade path during a cold call.
+// Bridge Dental Clinic is pinned first (lead showcase); the rest run
+// cheapest → most expensive (Essential → Advanced → Premium).
 export const PROJECTS = [
+  {
+    id: 'bridge',
+    name: 'Bridge Dental Clinic',
+    city: 'Pune, Maharashtra',
+    tier: 'advanced',
+    url: 'https://bridge-dental-clinic-site.vercel.app/',
+    tagline: '"Confident Smiles Start Here." — a warm, family-friendly practice with a full booking journey.',
+    screenshot: '/screenshots/bridge.jpg',
+    originalPrice: 719,
+    offerPrice: 479,
+    features: [
+      'Cinematic hero with animated stats counters (years, patients, satisfaction)',
+      'Full services grid — checkups, whitening, root canal, braces, implants, pediatric care',
+      'Doctor/team profiles for the whole family-dentistry roster',
+      '4-step guided booking-process walkthrough for nervous first-time patients',
+      'Insurance & wellness partner trust strip',
+      'Blogs & articles section to build ongoing SEO and credibility',
+      'FAQ accordion & one-tap appointment booking CTA',
+    ],
+  },
   {
     id: 'bright-smiles',
     name: 'Bright Smiles Dental Studio',
@@ -150,26 +170,6 @@ export const PROJECTS = [
       'Live enquiries/appointments inbox — see every lead the moment it comes in',
       'Edit services, doctors, gallery, testimonials, pricing & FAQ yourself — zero code, zero developer',
       'Supabase database — real backend, not a static site',
-    ],
-  },
-  {
-    id: 'bridge',
-    name: 'Bridge Dental Clinic',
-    city: 'Pune, Maharashtra',
-    tier: 'advanced',
-    url: 'https://bridge-dental-clinic-site.vercel.app/',
-    tagline: '"Confident Smiles Start Here." — a warm, family-friendly practice with a full booking journey.',
-    screenshot: '/screenshots/bridge.jpg',
-    originalPrice: 719,
-    offerPrice: 479,
-    features: [
-      'Cinematic hero with animated stats counters (years, patients, satisfaction)',
-      'Full services grid — checkups, whitening, root canal, braces, implants, pediatric care',
-      'Doctor/team profiles for the whole family-dentistry roster',
-      '4-step guided booking-process walkthrough for nervous first-time patients',
-      'Insurance & wellness partner trust strip',
-      'Blogs & articles section to build ongoing SEO and credibility',
-      'FAQ accordion & one-tap appointment booking CTA',
     ],
   },
 ];
